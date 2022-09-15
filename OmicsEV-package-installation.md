@@ -1,3 +1,4 @@
+We recommend to use OmicsEV with docker. If a user really wants to use OmicsEV without docker, the following code can be used to install OmicsEV in a local computer. Since there are many dependent packages needed to be installed, it may get errors when install some of the pakcages. Users may need to fix the errors case by case. If users need help, please open an issue at https://github.com/bzhanglab/OmicsEV/issues and provide R code to reproduce the errors and a screenshot of the error message.
 
 First install R 4.0.3 and then install OmicsEV using the following code:
 
